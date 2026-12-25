@@ -28,11 +28,11 @@ Click a screenshot to view it at full size.
 
 | Monthly pricing | Yearly pricing and expanded FAQ |
 | :---: | :---: |
-| [![Monthly plan comparison](./screenshots/monthly.png)](./screenshots/monthly.png) | [![Premium selected with terms and an FAQ answer open](./screenshots/yearly.png)](./screenshots/yearly.png) |
+| [![Monthly plan comparison](./screenshots/pricing-monthly.png)](./screenshots/pricing-monthly.png) | [![Premium selected with terms and an FAQ answer open](./screenshots/pricing-yearly.png)](./screenshots/pricing-yearly.png) |
 
 ### Mobile layout
 
-<a href="./screenshots/mobile.png"><img src="./screenshots/mobile.png" width="270" alt="Pricing plans stacked above the FAQ on a phone"></a>
+<a href="./screenshots/pricing-mobile.png"><img src="./screenshots/pricing-mobile.png" width="270" alt="Pricing plans stacked above the FAQ on a phone"></a>
 
 ## 🛠️ Technologies
 
