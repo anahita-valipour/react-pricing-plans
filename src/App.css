@@ -1,0 +1,276 @@
+body {
+  margin: 0;
+  background: #e9ece0;
+  color: #203a2e;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin: 0 0 16px;
+  padding: 48px 16px 0;
+  color: #1b462f;
+  font-size: 30px;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.username {
+  text-align: center;
+}
+
+.username-input {
+  box-sizing: border-box;
+  width: min(258px, calc(100% - 32px));
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid #d5d9d2;
+  border-radius: 6px;
+  background: #fff;
+  color: #203a2e;
+  font: inherit;
+}
+
+.username-input:focus {
+  border-color: #2a6244;
+  outline: 2px solid #2a624433;
+  outline-offset: 1px;
+}
+
+.username-input.long {
+  border-color: #b94a48;
+  background: #ffdddd;
+}
+
+.username-preview {
+  margin: 8px 16px 0;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.username-preview:empty {
+  margin: 0;
+}
+
+.error-message {
+  margin: 6px 16px 0;
+  color: #a42525;
+  font-size: 14px;
+}
+
+.bilingToggle {
+  display: flex;
+  width: fit-content;
+  margin: 34px auto 28px;
+  padding: 4px;
+  border: 1px solid #e1e4dc;
+  border-radius: 999px;
+  background: #f8f8f8;
+}
+
+.bilingToggle button {
+  min-height: 30px;
+  padding: 5px 22px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #203a2e;
+  font: 700 13px/20px Arial, sans-serif;
+  cursor: pointer;
+}
+
+.bilingToggle button:hover {
+  background: #e9ece0;
+}
+
+/* The Monthly button carries the active class when Monthly is selected. */
+.bilingToggle button.active,
+.bilingToggle button:first-child:not(.active) + button {
+  background: #1b462f;
+  color: #fff;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  width: min(892px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 233px;
+  padding: 22px 16px 23px;
+  border-radius: 12px;
+  background: #fff;
+  color: #111;
+  text-align: center;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 6%);
+  cursor: pointer;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 22px;
+  text-transform: capitalize;
+}
+
+.card p {
+  margin: 0 0 14px;
+  font-size: 16px;
+  line-height: 18px;
+}
+
+.card .price {
+  font-size: 42px;
+  line-height: 48px;
+}
+
+.card .price::after {
+  content: " $";
+}
+
+.card button,
+.confirm-button {
+  padding: 8px 15px;
+  border: 0;
+  border-radius: 5px;
+  background: #1b462f;
+  color: #fff;
+  font: 13px/15px Arial, sans-serif;
+  cursor: pointer;
+}
+
+.card button {
+  margin-top: auto;
+}
+
+.card.active {
+  background: #1b462f;
+  color: #fff;
+}
+
+.card.active button {
+  background: #fff;
+  color: #1b462f;
+  font-weight: 700;
+}
+
+.confirm-button {
+  margin: 16px 0 32px;
+}
+
+.faq {
+  box-sizing: border-box;
+  width: min(605px, calc(100% - 32px));
+  margin: 36px auto 24px;
+  padding: 36px 20px 24px;
+  border-radius: 14px;
+  background: #f8f8f8;
+}
+
+.faq h2 {
+  margin: 0 0 28px;
+  font-size: 23px;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.faq .termes-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 26px;
+}
+
+.faq .termes-box button {
+  min-height: 32px;
+  padding: 6px 15px;
+  border: 1px solid #d9d2d4;
+  border-radius: 999px;
+  background: #eee7e9;
+  color: #333;
+  font: 13px/18px Arial, sans-serif;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.faq .termes-box button:hover {
+  background: #e7dce0;
+}
+
+.faq .terms-content {
+  margin-top: 16px;
+  text-align: center;
+}
+
+.faq .terms-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.faq-item {
+  text-align: left;
+}
+
+.faq-item + .faq-item {
+  border-top: 1px solid #dedfdb;
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.faq-question:hover {
+  color: #2a6244;
+}
+
+.faq-toggle {
+  display: grid;
+  flex: 0 0 18px;
+  place-items: center;
+  font-size: 16px;
+}
+
+.faq-answer {
+  padding: 0 30px 12px 0;
+  color: #354139;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+button:focus-visible {
+  outline: 2px solid #427c5c;
+  outline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+  h1 {
+    padding-top: 32px;
+    font-size: 26px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .faq {
+    margin-top: 28px;
+    padding: 28px 16px 20px;
+  }
+}
